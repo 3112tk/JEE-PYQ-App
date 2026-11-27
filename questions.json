@@ -1,0 +1,675 @@
+[
+  {
+    "id": 1,
+    "year": 2026,
+    "shift": "2 April · Morning Shift",
+    "type": "MCQ",
+    "answer": "B",
+    "text": "The velocity of a particle is given as a vector function of position. Find the magnitude of acceleration at (1, 2, 4).",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "",
+    "verifiedText": false,
+    "note": ""
+  },
+  {
+    "id": 2,
+    "year": 2024,
+    "shift": "5 April · Morning Shift",
+    "type": "MCQ",
+    "answer": "B",
+    "text": "Find the angle between vector Q and the resultant of (2Q + 2P) and (2Q − 2P).",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "",
+    "verifiedText": false,
+    "note": ""
+  },
+  {
+    "id": 3,
+    "year": 2024,
+    "shift": "31 January · Evening Shift",
+    "type": "MCQ",
+    "answer": "A",
+    "text": "Two vectors A and B have equal magnitude R and are inclined at angle θ. Identify the correct magnitude relation.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "",
+    "verifiedText": false,
+    "note": ""
+  },
+  {
+    "id": 4,
+    "year": 2023,
+    "shift": "15 April · Morning Shift",
+    "type": "MCQ",
+    "answer": "B",
+    "text": "A vector in the x-y plane makes an angle of 30° with the y-axis. Its y-component has magnitude 2√3. Find the magnitude of its x-component.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "",
+    "verifiedText": true,
+    "note": ""
+  },
+  {
+    "id": 5,
+    "year": 2023,
+    "shift": "11 April · Evening Shift",
+    "type": "MCQ",
+    "answer": "B",
+    "text": "When vector A = 2i + 3j + 2k is subtracted from vector B, it gives a vector equal to 2j. Find |B|.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "",
+    "verifiedText": true,
+    "note": ""
+  },
+  {
+    "id": 6,
+    "year": 2023,
+    "shift": "8 April · Morning Shift",
+    "type": "MCQ",
+    "answer": "C",
+    "text": "Two perpendicular forces have magnitudes A and A/2. Find the magnitude of their resultant.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "",
+    "verifiedText": true,
+    "note": ""
+  },
+  {
+    "id": 7,
+    "year": 2023,
+    "shift": "24 January · Evening Shift",
+    "type": "MCQ",
+    "answer": "D",
+    "text": "Vectors P = i + 2mj + mk and Q = 4i − 2j + mk are perpendicular. Find m.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "",
+    "verifiedText": true,
+    "note": ""
+  },
+  {
+    "id": 8,
+    "year": 2022,
+    "shift": "29 June · Morning Shift",
+    "type": "MCQ",
+    "answer": "C",
+    "text": "Two vectors A and B have equal magnitudes. If |A + B| = 2|A − B|, find the angle between them.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "",
+    "verifiedText": false,
+    "note": ""
+  },
+  {
+    "id": 9,
+    "year": 2022,
+    "shift": "25 June · Morning Shift",
+    "type": "MCQ",
+    "answer": "C",
+    "text": "A vector A has constant non-zero magnitude. Identify the expression that is always true.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "",
+    "verifiedText": false,
+    "note": ""
+  },
+  {
+    "id": 10,
+    "year": 2022,
+    "shift": "25 June · Morning Shift",
+    "type": "MCQ",
+    "answer": "B",
+    "text": "Choose the true relation for two unit vectors A and B making an angle θ.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "",
+    "verifiedText": false,
+    "note": ""
+  },
+  {
+    "id": 11,
+    "year": 2021,
+    "shift": "31 August · Evening Shift",
+    "type": "MCQ",
+    "answer": "B",
+    "text": "Two forces (P + Q) and (P − Q), with P perpendicular to Q, act at two different angles. Evaluate the statements about their resultants.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "",
+    "verifiedText": false,
+    "note": ""
+  },
+  {
+    "id": 12,
+    "year": 2021,
+    "shift": "27 August · Morning Shift",
+    "type": "MCQ",
+    "answer": "A",
+    "text": "Find the approximate resultant of five forces shown in the diagram (take √3 = 1.7 and √2 = 1.4).",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "",
+    "verifiedText": true,
+    "note": "Original PDF includes a diagram or mathematical notation; verify the displayed stem against the source before relying on it."
+  },
+  {
+    "id": 13,
+    "year": 2021,
+    "shift": "26 August · Evening Shift",
+    "type": "MCQ",
+    "answer": "C",
+    "text": "Using the given vector diagram and angle 120°, find the angle between A and (A − B).",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "",
+    "verifiedText": false,
+    "note": "Original PDF includes a diagram or mathematical notation; verify the displayed stem against the source before relying on it."
+  },
+  {
+    "id": 14,
+    "year": 2021,
+    "shift": "26 August · Morning Shift",
+    "type": "MCQ",
+    "answer": "A",
+    "text": "Three equal-magnitude vectors OA, OB and OC are shown. Find the direction of OA + OB − OC with the x-axis.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "",
+    "verifiedText": true,
+    "note": "Original PDF includes a diagram or mathematical notation; verify the displayed stem against the source before relying on it."
+  },
+  {
+    "id": 15,
+    "year": 2021,
+    "shift": "27 July · Morning Shift",
+    "type": "MCQ",
+    "answer": "A",
+    "text": "Assertion–Reason question on four points on a semicircular arc and polygon law of vector addition.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "",
+    "verifiedText": false,
+    "note": "Original PDF includes a diagram or mathematical notation; verify the displayed stem against the source before relying on it."
+  },
+  {
+    "id": 16,
+    "year": 2021,
+    "shift": "25 July · Evening Shift",
+    "type": "MCQ",
+    "answer": "B",
+    "text": "Two equal-magnitude vectors X and Y satisfy |X − Y| = n|X + Y|. Find the angle between them.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "",
+    "verifiedText": false,
+    "note": ""
+  },
+  {
+    "id": 17,
+    "year": 2021,
+    "shift": "25 July · Morning Shift",
+    "type": "MCQ",
+    "answer": "B",
+    "text": "Match vector equations in List I with the corresponding vector diagrams in List II.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "",
+    "verifiedText": false,
+    "note": "Original PDF includes a diagram or mathematical notation; verify the displayed stem against the source before relying on it."
+  },
+  {
+    "id": 18,
+    "year": 2021,
+    "shift": "22 July · Evening Shift",
+    "type": "MCQ",
+    "answer": "B",
+    "text": "Find the projection of A = i + j + k on B = i + j.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "",
+    "verifiedText": true,
+    "note": ""
+  },
+  {
+    "id": 19,
+    "year": 2021,
+    "shift": "20 July · Evening Shift",
+    "type": "MCQ",
+    "answer": "D",
+    "text": "Two equal-magnitude vectors P and Q satisfy |P + Q| = n|P − Q|. Find the angle between them.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "",
+    "verifiedText": false,
+    "note": ""
+  },
+  {
+    "id": 20,
+    "year": 2021,
+    "shift": "20 July · Morning Shift",
+    "type": "MCQ",
+    "answer": "C",
+    "text": "Given A·B = |A × B|, find |A − B|.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "",
+    "verifiedText": true,
+    "note": ""
+  },
+  {
+    "id": 21,
+    "year": 2021,
+    "shift": "25 February · Morning Shift",
+    "type": "MCQ",
+    "answer": "B",
+    "text": "In an equal-sided octagon ABCDEFGH, find the sum of the vectors AB + AC + AD + AE + AF + AG + AH, given AO = 2i + 3j − 4k.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "",
+    "verifiedText": false,
+    "note": "Original PDF includes a diagram or mathematical notation; verify the displayed stem against the source before relying on it."
+  },
+  {
+    "id": 22,
+    "year": 2019,
+    "shift": "8 April · Evening Slot",
+    "type": "MCQ",
+    "answer": "A",
+    "text": "Given |A1| = 3, |A2| = 5 and |A1 + A2| = 5, evaluate (2A1 + 3A2)·(3A1 − 2A2).",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "",
+    "verifiedText": true,
+    "note": ""
+  },
+  {
+    "id": 23,
+    "year": 2019,
+    "shift": "10 January · Evening Slot",
+    "type": "MCQ",
+    "answer": "C",
+    "text": "Two equal-magnitude vectors A and B satisfy |A + B| = n|A − B|. Find the angle between them.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "",
+    "verifiedText": false,
+    "note": ""
+  },
+  {
+    "id": 24,
+    "year": 2019,
+    "shift": "10 January · Evening Slot",
+    "type": "MCQ",
+    "answer": "D",
+    "text": "Forces P and Q have magnitudes 2F and 3F. If Q is doubled and the resultant also doubles, find the angle between them.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "",
+    "verifiedText": true,
+    "note": ""
+  },
+  {
+    "id": 25,
+    "year": 2019,
+    "shift": "10 January · Morning Slot",
+    "type": "MCQ",
+    "answer": "B",
+    "text": "In the given cube of side a, find the vector from the centre of face ABOD to the centre of face BEFO.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "",
+    "verifiedText": false,
+    "note": "Original PDF includes a diagram or mathematical notation; verify the displayed stem against the source before relying on it."
+  },
+  {
+    "id": 26,
+    "year": 2018,
+    "shift": "16 April · Morning Slot",
+    "type": "MCQ",
+    "answer": "B",
+    "text": "Given vectors A = (i + j) and B = (2i − j), find the magnitude of a coplanar vector C satisfying the stated dot-product condition.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "",
+    "verifiedText": false,
+    "note": "Original PDF includes a diagram or mathematical notation; verify the displayed stem against the source before relying on it."
+  },
+  {
+    "id": 27,
+    "year": 2015,
+    "shift": "11 April · Morning Slot",
+    "type": "MCQ",
+    "answer": "C",
+    "text": "A vector A is rotated by a small angle Δθ (Δθ ≪ 1) to get B. Find |B − A|.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "",
+    "verifiedText": false,
+    "note": ""
+  },
+  {
+    "id": 28,
+    "year": 2004,
+    "shift": "AIEEE",
+    "type": "MCQ",
+    "answer": "C",
+    "text": "If A × B = B × A, find the angle between A and B.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "",
+    "verifiedText": true,
+    "note": ""
+  },
+  {
+    "id": 29,
+    "year": 2002,
+    "shift": "AIEEE",
+    "type": "MCQ",
+    "answer": "B",
+    "text": "Two forces have sum of magnitudes 18 N and resultant 12 N, perpendicular to the smaller force. Find the magnitudes of the forces.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "",
+    "verifiedText": true,
+    "note": ""
+  },
+  {
+    "id": 30,
+    "year": 2025,
+    "shift": "23 January · Morning Shift",
+    "type": "Numerical",
+    "answer": "3",
+    "text": "Two particles are at equal distance from the origin. Their position vectors are A = 2i + 3nj + 2k and B = 2i − 2j + 4pk. If the vectors are perpendicular, find n − 1.",
+    "options": [],
+    "explanation": "",
+    "verifiedText": true,
+    "note": ""
+  },
+  {
+    "id": 31,
+    "year": 2024,
+    "shift": "9 April · Evening Shift",
+    "type": "Numerical",
+    "answer": "150",
+    "text": "The resultant of vectors A and B is perpendicular to A and has magnitude half that of B. Find the angle between A and B in degrees.",
+    "options": [],
+    "explanation": "",
+    "verifiedText": true,
+    "note": ""
+  },
+  {
+    "id": 32,
+    "year": 2024,
+    "shift": "9 April · Morning Shift",
+    "type": "Numerical",
+    "answer": "3",
+    "text": "If vectors a and b make angle cos⁻¹(5/9), and |a + b| = √2|a − b| for |a| = n|b|, find integer n.",
+    "options": [],
+    "explanation": "",
+    "verifiedText": true,
+    "note": ""
+  },
+  {
+    "id": 33,
+    "year": 2024,
+    "shift": "8 April · Morning Shift",
+    "type": "Numerical",
+    "answer": "3",
+    "text": "Three vectors OP, OQ and OR of magnitude A act as shown in the figure. Their resultant is A√x. Find x.",
+    "options": [],
+    "explanation": "",
+    "verifiedText": true,
+    "note": ""
+  },
+  {
+    "id": 34,
+    "year": 2024,
+    "shift": "6 April · Morning Shift",
+    "type": "Numerical",
+    "answer": "4",
+    "text": "For three given vectors A, B and C, if A·(B × C) = 0, find x.",
+    "options": [],
+    "explanation": "",
+    "verifiedText": true,
+    "note": "Original PDF includes a diagram or mathematical notation; verify the displayed stem against the source before relying on it."
+  },
+  {
+    "id": 35,
+    "year": 2024,
+    "shift": "4 April · Morning Shift",
+    "type": "Numerical",
+    "answer": "6",
+    "text": "Two forces act on a body; one is thrice the other and their resultant equals the larger force. Given cos⁻¹(1/n) for their angle, find |n|.",
+    "options": [],
+    "explanation": "",
+    "verifiedText": true,
+    "note": ""
+  },
+  {
+    "id": 36,
+    "year": 2024,
+    "shift": "30 January · Evening Shift",
+    "type": "Numerical",
+    "answer": "4",
+    "text": "A vector has the same magnitude as A = 3i + 4j and is parallel to B = 4i + 3j. Its first-quadrant components are x and 3. Find x.",
+    "options": [],
+    "explanation": "",
+    "verifiedText": true,
+    "note": ""
+  },
+  {
+    "id": 37,
+    "year": 2023,
+    "shift": "25 January · Morning Shift",
+    "type": "Numerical",
+    "answer": "4",
+    "text": "Given vectors P and Q, the unit vector along P × Q is expressed in terms of x. Find x.",
+    "options": [],
+    "explanation": "",
+    "verifiedText": false,
+    "note": "Original PDF includes a diagram or mathematical notation; verify the displayed stem against the source before relying on it."
+  },
+  {
+    "id": 38,
+    "year": 2023,
+    "shift": "24 January · Morning Shift",
+    "type": "Numerical",
+    "answer": "1",
+    "text": "Vectors ai + bj + k and 2i − 3j + 4k are perpendicular; with 3a + 2b = 7 and a/b = 2/5, find x.",
+    "options": [],
+    "explanation": "",
+    "verifiedText": true,
+    "note": ""
+  },
+  {
+    "id": 39,
+    "year": 2022,
+    "shift": "28 July · Morning Shift",
+    "type": "Numerical",
+    "answer": "5",
+    "text": "The projection of 2i + 4j − 2k on i + 2j + αk is zero. Find α.",
+    "options": [],
+    "explanation": "",
+    "verifiedText": true,
+    "note": ""
+  },
+  {
+    "id": 40,
+    "year": 2022,
+    "shift": "26 July · Evening Shift",
+    "type": "Numerical",
+    "answer": "2",
+    "text": "Given vectors A = (2i + 3j − k) and B = (i + 2j + 2k), find the magnitude of the component of A along B.",
+    "options": [],
+    "explanation": "",
+    "verifiedText": true,
+    "note": ""
+  },
+  {
+    "id": 41,
+    "year": 2021,
+    "shift": "22 July · Evening Shift",
+    "type": "Numerical",
+    "answer": "3",
+    "text": "Three particles move along vectors A, B and C, then move normal to the planes formed by vector pairs. Find x from the angle between directions.",
+    "options": [],
+    "explanation": "",
+    "verifiedText": false,
+    "note": "Original PDF includes a diagram or mathematical notation; verify the displayed stem against the source before relying on it."
+  },
+  {
+    "id": 42,
+    "year": 2021,
+    "shift": "16 March · Morning Shift",
+    "type": "Numerical",
+    "answer": "82",
+    "text": "A 100 N vertical force is resolved parallel to two thin rods AB and AC. Using the given angles, find the component along AC to the nearest integer.",
+    "options": [],
+    "explanation": "",
+    "verifiedText": true,
+    "note": "Original PDF includes a diagram or mathematical notation; verify the displayed stem against the source before relying on it."
+  },
+  {
+    "id": 43,
+    "year": 2021,
+    "shift": "25 February · Evening Shift",
+    "type": "Numerical",
+    "answer": "180",
+    "text": "If P × Q = Q × P, find the angle θ between P and Q in the given interval.",
+    "options": [],
+    "explanation": "",
+    "verifiedText": true,
+    "note": ""
+  },
+  {
+    "id": 44,
+    "year": 2020,
+    "shift": "7 January · Evening Slot",
+    "type": "Numerical",
+    "answer": "90",
+    "text": "The sum of two forces P and Q is R, with |R| = |P|. Find the angle made by the resultant of 2P and Q with Q.",
+    "options": [],
+    "explanation": "",
+    "verifiedText": true,
+    "note": ""
+  }
+]

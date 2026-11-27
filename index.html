@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#101827"><title>JEE PYQ Master</title>
+<style>
+:root{--bg:#0c1422;--panel:#152238;--panel2:#1c2c45;--text:#f3f6fb;--muted:#9eacc2;--accent:#6ea8fe;--good:#28c281;--bad:#ff6b78;--line:#2a3b55}
+body.light{--bg:#f3f6fb;--panel:#fff;--panel2:#eaf0f8;--text:#152238;--muted:#65758d;--accent:#245fc4;--line:#d6dfeb}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px system-ui,-apple-system,Segoe UI,sans-serif}
+header{padding:18px 18px 14px;background:linear-gradient(135deg,#10213b,#18365d);color:white;position:sticky;top:0;z-index:3}
+.brand{font-size:21px;font-weight:850;letter-spacing:.3px}.sub{font-size:12px;color:#b9c9df;margin-top:3px}
+main{max-width:760px;margin:auto;padding:18px 15px 40px}.row{display:flex;gap:10px;align-items:center;justify-content:space-between}.muted{color:var(--muted)}.small{font-size:12px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:16px;margin:12px 0;box-shadow:0 8px 22px #00000012}
+h1{font-size:26px;margin:6px 0 4px}h2{font-size:19px;margin:5px 0 12px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+button,.tile{border:0;border-radius:13px;padding:14px;background:var(--panel2);color:var(--text);font-weight:700;text-align:left;font-size:15px;cursor:pointer}
+.primary{background:var(--accent);color:white;text-align:center;width:100%}.ghost{border:1px solid var(--line);background:transparent;text-align:center}.pill{font-size:11px;padding:5px 9px;border-radius:30px;background:#24466e;color:#dceaff}
+.progress{height:7px;background:var(--panel2);border-radius:10px;overflow:hidden;margin:12px 0}.progress span{display:block;height:100%;background:var(--good)}
+.option{display:block;width:100%;margin:9px 0;border:1px solid var(--line);background:var(--panel);font-weight:500}.option.selected{border:2px solid var(--accent);background:var(--panel2)}
+input,textarea,select{width:100%;border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:11px;padding:12px;margin:6px 0 12px;font:inherit}
+textarea{min-height:85px}.nav{display:flex;gap:8px}.nav button{flex:1;text-align:center}.hide{display:none!important}
+.stat{font-size:25px;font-weight:800}.resultgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.ok{color:var(--good)}.wrong{color:var(--bad)}
+footer{text-align:center;color:var(--muted);font-size:11px;padding:25px}
+</style></head><body>
+<header><div class="row"><div><div class="brand">JEE PYQ MASTER</div><div class="sub">Your offline exam practice companion</div></div><button class="ghost" style="color:white;padding:9px 12px" onclick="toggleTheme()">◐ Theme</button></div></header>
+<main>
+<section id="home">
+ <div class="card"><span class="pill">OFFLINE MODE</span><h1>Prepare. Practise. Improve.</h1><p class="muted">Chapter-wise previous year questions, timed practice and detailed review.</p>
+ <div class="grid"><button onclick="chooseExam('JEE Main')">JEE MAIN<br><span class="small muted">PYQ practice</span></button><button onclick="chooseExam('JEE Advanced')">JEE ADVANCED<br><span class="small muted">PYQ practice</span></button></div></div>
+ <div class="card"><h2>Continue practice</h2><div class="row"><div><b>Physics · Vector Algebra</b><div class="small muted">44 questions · 2002–2026</div></div><span class="pill">READY</span></div><button class="primary" style="margin-top:14px" onclick="startQuiz()">Start Vector Algebra quiz →</button></div>
+ <div class="grid"><button onclick="showAdmin()">＋ Add typed questions</button><button onclick="showHistory()">▤ Practice history</button></div>
+</section>
+<section id="quiz" class="hide">
+ <div class="row"><span class="pill" id="examLabel">JEE MAIN · PHYSICS</span><b id="timer">00:00</b></div>
+ <div class="row small muted" style="margin-top:14px"><span id="qCount">QUESTION 1 / 44</span><span id="qYear"></span></div><div class="progress"><span id="progress" style="width:2%"></span></div>
+ <div class="card"><div class="row"><span class="small muted" id="qMeta">Vector Algebra</span><span class="pill" id="qType">MCQ</span></div><h2 id="qText" style="line-height:1.55;margin-top:17px"></h2><div id="options"></div><div id="numInputWrap" class="hide"><label class="small muted">Enter numerical answer</label><input id="numAnswer" inputmode="decimal" placeholder="Your answer"></div><p id="questionNote" class="small muted"></p></div>
+ <div class="nav"><button class="ghost" onclick="prevQ()">← Previous</button><button class="ghost" onclick="markReview()">☆ Mark</button><button class="primary" onclick="nextQ()">Next →</button></div>
+ <button class="primary" style="margin-top:12px;background:#30435f" onclick="finishQuiz()">Submit test</button>
+</section>
+<section id="result" class="hide"><div class="card"><span class="pill">TEST COMPLETED</span><h1>Your performance</h1><div class="resultgrid"><div><div class="small muted">Score</div><div class="stat" id="score">0</div></div><div><div class="small muted">Percentage</div><div class="stat" id="percent">0%</div></div><div><div class="small muted">Correct</div><div class="stat ok" id="correct">0</div></div><div><div class="small muted">Incorrect</div><div class="stat wrong" id="incorrect">0</div></div><div><div class="small muted">Skipped</div><div class="stat" id="skipped">0</div></div><div><div class="small muted">Time taken</div><div class="stat" id="elapsed">0:00</div></div></div></div>
+ <h2>Question-wise review</h2><div id="reviewList"></div><button class="primary" onclick="goHome()">Back to home</button></section>
+<section id="admin" class="hide"><div class="card"><h2>Add a typed question</h2><label class="small muted">Question text</label><textarea id="newText" placeholder="Type question here…"></textarea><label class="small muted">Question year / date / shift</label><input id="newDate" placeholder="e.g. JEE Main 2026 · 2 April Morning"><label class="small muted">Type</label><select id="newType"><option>MCQ</option><option>Numerical</option></select><label class="small muted">Correct answer (A/B/C/D or number)</label><input id="newAnswer" placeholder="Correct answer"><label class="small muted">Explanation</label><textarea id="newExplanation" placeholder="Step-by-step solution…"></textarea><button class="primary" onclick="saveQuestion()">Save question offline</button><button class="ghost" style="width:100%;margin-top:8px" onclick="goHome()">Cancel</button></div></section>
+<section id="history" class="hide"><div class="card"><h2>Practice history</h2><div id="historyList" class="muted">No completed tests yet.</div><button class="ghost" style="width:100%;margin-top:12px" onclick="goHome()">Back</button></div></section>
+</main><footer>JEE PYQ MASTER · Offline-first study app</footer>
+<script>
+let bank=[],exam='JEE Main',idx=0,answers={},marked={},start=0,tick=null,elapsed=0;
+const $=id=>document.getElementById(id);
+fetch('questions.json').then(r=>r.json()).then(d=>{bank=d;});
+function toggleTheme(){document.body.classList.toggle('light');localStorage.setItem('theme',document.body.classList.contains('light')?'light':'dark')}
+if(localStorage.getItem('theme')==='light')document.body.classList.add('light');
+function hideAll(){['home','quiz','result','admin','history'].forEach(x=>$(x).classList.add('hide'))}
+function chooseExam(e){exam=e;startQuiz()}
+function startQuiz(){if(!bank.length){alert('Question bank is loading. Try again.');return}idx=0;answers={};marked={};elapsed=0;start=Date.now();hideAll();$('quiz').classList.remove('hide');$('examLabel').textContent=exam.toUpperCase()+' · PHYSICS';render();clearInterval(tick);tick=setInterval(()=>{elapsed=Math.floor((Date.now()-start)/1000);$('timer').textContent=fmt(elapsed)},1000)}
+function fmt(s){return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')}
+function render(){let q=bank[idx];$('qCount').textContent=`QUESTION ${idx+1} / ${bank.length}`;$('qYear').textContent=q.year;$('progress').style.width=((idx+1)/bank.length*100)+'%';$('qMeta').textContent=`JEE Main ${q.year} · ${q.shift}`;$('qType').textContent=q.type;$('qText').textContent=q.text;$('questionNote').textContent=q.note||'';let opt=$('options');opt.innerHTML='';$('numInputWrap').classList.toggle('hide',q.type!=='Numerical');if(q.type==='MCQ'){['A','B','C','D'].forEach(v=>{let b=document.createElement('button');b.className='option'+(answers[q.id]===v?' selected':'');b.textContent=v+')  Option '+v;b.onclick=()=>{answers[q.id]=v;render()};opt.appendChild(b)})}else $('numAnswer').value=answers[q.id]||'';$('numAnswer').oninput=e=>answers[q.id]=e.target.value}
+function prevQ(){if(idx>0){idx--;render()}}function nextQ(){if(idx<bank.length-1){idx++;render()}else finishQuiz()}
+function markReview(){marked[bank[idx].id]=!marked[bank[idx].id];alert(marked[bank[idx].id]?'Marked for review':'Mark removed')}
+function finishQuiz(){clearInterval(tick);elapsed=Math.floor((Date.now()-start)/1000);let c=0,w=0,s=0,score=0;bank.forEach(q=>{let a=answers[q.id];if(a===undefined||a===''){s++;return}let ok=q.type==='Numerical'?Math.abs(Number(a)-Number(q.answer))<0.01:String(a).trim().toUpperCase()===String(q.answer).toUpperCase();if(ok){c++;score+=4}else{w++;score-=1}});let pct=Math.max(0,score)/(bank.length*4)*100;hideAll();$('result').classList.remove('hide');$('score').textContent=score;$('percent').textContent=pct.toFixed(1)+'%';$('correct').textContent=c;$('incorrect').textContent=w;$('skipped').textContent=s;$('elapsed').textContent=fmt(elapsed);let list=$('reviewList');list.innerHTML='';bank.forEach((q,i)=>{let a=answers[q.id]??'Not attempted';let ok=String(a).toUpperCase()===String(q.answer).toUpperCase();let d=document.createElement('div');d.className='card';d.innerHTML=`<b>Q${q.id} · ${q.year}</b><p>${q.text}</p><div class="${ok?'ok':'wrong'}">Your answer: ${a} · Correct: ${q.answer}</div><p class="small muted">${q.explanation||'Detailed worked explanation is not yet included for this question.'}</p>`;list.appendChild(d)});let h=JSON.parse(localStorage.getItem('history')||'[]');h.unshift({date:new Date().toLocaleString(),score,percent:pct.toFixed(1),correct:c,wrong:w,time:fmt(elapsed)});localStorage.setItem('history',JSON.stringify(h.slice(0,30)))}
+function showAdmin(){hideAll();$('admin').classList.remove('hide')}function showHistory(){hideAll();$('history').classList.remove('hide');let h=JSON.parse(localStorage.getItem('history')||'[]');$('historyList').innerHTML=h.length?h.map(x=>`<div class="card"><b>${x.date}</b><p>Score ${x.score} · ${x.percent}% · Correct ${x.correct} · Incorrect ${x.wrong} · ${x.time}</p></div>`).join(''):'No completed tests yet.'}
+function saveQuestion(){let t=$('newText').value.trim(),a=$('newAnswer').value.trim();if(!t||!a){alert('Enter question text and correct answer.');return}let n=Math.max(...bank.map(q=>q.id))+1;bank.push({id:n,year:new Date().getFullYear(),shift:$('newDate').value||'User-added question',type:$('newType').value,answer:a,text:t,options:['A','B','C','D'],explanation:$('newExplanation').value,verifiedText:true,note:''});localStorage.setItem('customQuestions',JSON.stringify(bank.filter(q=>q.id>44)));alert('Question saved on this device.');goHome()}
+function goHome(){hideAll();$('home').classList.remove('hide')}
+</script></body></html>
